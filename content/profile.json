@@ -498,12 +498,16 @@
         "issuer": "Amazon Web Services"
       },
       {
-        "name": "AWS Cloud Quest: Generative AI Practitioner",
+        "name": "AWS Partner: Generative AI Essentials",
         "issuer": "Amazon Web Services"
       },
       {
-        "name": "AWS Cloud Quest: Cloud Practitioner",
-        "issuer": "Amazon Web Services"
+        "name": "Claude Architect Foundations",
+        "issuer": "O'Reilly"
+      },
+      {
+        "name": "AWS Lambda For The .NET Developer",
+        "issuer": "Udemy"
       },
       {
         "name": {
@@ -511,13 +515,6 @@
           "en": "RabbitMQ: A to Z with examples"
         },
         "issuer": "Udemy"
-      },
-      {
-        "name": {
-          "pt": "Microsserviços com Spring Cloud",
-          "en": "Microservices with Spring Cloud"
-        },
-        "issuer": "Rocketseat"
       },
       {
         "name": {
