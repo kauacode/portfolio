@@ -19,6 +19,7 @@ import { Icon } from '../../shared/icon';
 import { Parallax } from './parallax';
 
 const AWS_ISSUER = 'Amazon Web Services';
+const ANTHROPIC_ISSUER = 'Anthropic';
 const PORTRAIT_WIDTHS = [320, 480, 640] as const;
 const PORTRAIT_SIZES = '(max-width: 860px) min(64vw, 300px), 460px';
 
@@ -50,6 +51,17 @@ export class Hero {
     const lang = this.locale.lang();
     const { person, hero, certifications } = this.profile;
     const aws = certifications.filter((c) => c.issuer === AWS_ISSUER).length;
+    const anthropic = certifications.filter((c) => c.issuer === ANTHROPIC_ISSUER).length;
+    const certSummary =
+      aws && anthropic
+        ? `${aws}× AWS & Anthropic Certified`
+        : aws
+          ? `${aws}× AWS Certified`
+          : anthropic
+            ? anthropic > 1
+              ? `${anthropic}× Anthropic Certified`
+              : 'Anthropic Certified'
+            : null;
     return [
       { label: text.fact_current, value: `${person.company} · ${hero.sector[lang]}` },
       {
@@ -58,7 +70,7 @@ export class Hero {
           years: wholeYearsSince(person.careerStart, this.today),
         }),
       },
-      ...(aws ? [{ label: text.fact_certs, value: `${aws}× AWS Certified` }] : []),
+      ...(certSummary ? [{ label: text.fact_certs, value: certSummary }] : []),
       { label: text.fact_base, value: person.area[lang] },
     ];
   });

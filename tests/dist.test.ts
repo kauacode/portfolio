@@ -24,7 +24,7 @@ describe('páginas pré-renderizadas', () => {
       'Ciência da Computação',
       'kauabraccio7@gmail.com',
       '2+ anos em desenvolvimento',
-      '1 ano e 8 meses de uso profissional · CI&T',
+      '1 ano e 10 meses de uso profissional · CI&T',
     ]) {
       assert.ok(pt.includes(needle), needle);
     }

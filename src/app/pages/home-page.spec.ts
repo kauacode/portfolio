@@ -26,7 +26,7 @@ describe('HomePage', () => {
   it('deriva os fatos das datas e das certificações', async () => {
     const pt = text(await render('pt'));
     expect(pt).toContain('2+ anos em desenvolvimento');
-    expect(pt).toContain('2× AWS Certified');
+    expect(pt).toContain('2× AWS & Anthropic Certified');
     expect(pt).toContain('1 ano e 8 meses de uso profissional · CI&T');
     expect(pt).toContain('dez. 2025 – atual · 11 meses');
   });

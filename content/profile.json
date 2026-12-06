@@ -2,7 +2,7 @@
   "site": {
     "url": "https://portfolio.kauabraccio.workers.dev",
     "show_github": false,
-    "updated": "2026-10"
+    "updated": "2026-12"
   },
   "person": {
     "name": "Kauã Braccio",
@@ -36,8 +36,8 @@
       "en": "Kauã Braccio · Software Engineer | C#, .NET & AWS Serverless"
     },
     "description": {
-      "pt": "Engenheiro de software na CI&T. Desenvolvo APIs, integrações e aplicações Serverless em C#, .NET e AWS para o setor financeiro e bancário. 2× AWS Certified.",
-      "en": "Software engineer at CI&T. I build APIs, integrations and serverless applications with C#, .NET and AWS for the financial and banking sector. 2× AWS Certified."
+      "pt": "Engenheiro de software na CI&T. Desenvolvo APIs, integrações e aplicações Serverless em C#, .NET e AWS para o setor bancário. 2× AWS & Anthropic Certified.",
+      "en": "Software engineer at CI&T. I build APIs, integrations and serverless applications with C#, .NET and AWS for the banking sector. 2× AWS & Anthropic Certified."
     },
     "og_alt": {
       "pt": "Kauã Braccio, Engenheiro de Software. C#, .NET e AWS Serverless.",
@@ -366,15 +366,15 @@
       "location": "Jaguariúna, SP",
       "start": 2023,
       "end": 2026,
-      "status": "in_progress",
+      "status": "completed",
       "schedule": {
         "pt": "Noturno",
         "en": "Evening program"
       },
       "color": "blue",
       "summary": {
-        "pt": "Base em engenharia de software, arquitetura de software e fundamentos da computação, cursada em paralelo ao trabalho.",
-        "en": "Foundations in software engineering, software architecture and computer science, taken alongside work."
+        "pt": "Base em engenharia de software, arquitetura de software e fundamentos da computação, concluída em paralelo ao trabalho.",
+        "en": "Foundations in software engineering, software architecture and computer science, completed alongside work."
       },
       "topics": [
         {
@@ -479,13 +479,17 @@
         }
       },
       {
-        "name": "Claude Architect Foundations",
-        "issuer": "O'Reilly",
-        "issued": "2026-07-16",
-        "expires": null,
-        "url": "https://www.credly.com/badges/e3358200-9775-40a6-bd67-ed7766e0f9c0",
+        "name": "Claude Certified Developer - Foundations",
+        "code": "CCDV-F",
+        "issuer": "Anthropic",
+        "issued": "2026-12-06",
+        "expires": "2027-12-06",
+        "url": "https://www.credly.com/badges/7836c82e-a903-4e15-b0ff-8ede877a2745",
         "color": "blue",
-        "note": null
+        "note": {
+          "pt": "Agentes, Claude API, engenharia de contexto, prompt engineering, servidores MCP, avaliação/debugging, otimização e segurança.",
+          "en": "AI agents, Claude API, context engineering, prompt engineering, MCP servers, evaluation/debugging, optimization and security."
+        }
       }
     ],
     "others": [
@@ -619,7 +623,13 @@
           "pt": "IA no desenvolvimento",
           "en": "AI in development"
         },
-        "items": ["Agentic SDLC", "Specification-Driven Development", "Amazon Bedrock"]
+        "items": [
+          "Agentic SDLC",
+          "Specification-Driven Development",
+          "Claude API",
+          "MCP (Model Context Protocol)",
+          "Amazon Bedrock"
+        ]
       }
     ]
   }
